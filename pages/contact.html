@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../fontawesome-free-7.3.1-web/css/all.min.css">
+    <title>極客機研所-意見回饋</title>
+</head>
+
+<body>
+
+    <header id="頁首區塊">
+
+        <div id="頂部導覽橫幅">
+            <a href="#top"><img id="Logo" src="../images/logo-blue.png" alt="極客機研所Logo"></a>
+            <nav id="主導覽列">
+                <a class="導覽列按鈕" href="../index.html"><i class="fas fa-home"></i> 網站首頁</a>
+                <a class="導覽列按鈕" href="about.html"><i class="fas fa-info-circle"></i> 關於我們</a>
+                <a class="導覽列按鈕" href="repair.html"><i class="fas fa-wrench"></i> 我要送修</a>
+                <a id="目前頁面" class="導覽列按鈕"><i class="fas fa-comment"></i> 意見回饋</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <main id="主要內容區">
+
+        <div id="分頁標題區塊">
+            <h1 id="網站主標題">意見回饋</h1>
+            <p>您的每一則建議，都是極客機研所持續進步的動力</p>
+        </div>
+
+        <hr class="分隔線">
+
+        <section id="回饋說明">
+
+            <h2>回饋說明</h2>
+            <p>感謝您信任並選擇極客機研所為您服務！無論是完修後的使用心得、報價流程建議，或是有任何疑問想聯繫我們，都歡迎填寫下方表單送出。</p>
+
+        </section>
+
+        <section id="意見回饋表單區塊">
+
+            <h2>意見回饋表單</h2>
+            <form action="" method="post">
+
+                <label for="user-name">您的稱呼</label><br>
+                <input type="text" id="user-name" name="user-name" placeholder="可填寫暱稱或手機型號，例如：桃園王先生 / OPPO A73 機主" required><br>
+
+                <label for="本次體驗的服務項目">本次體驗的服務項目</label><br>
+                <select id="本次體驗的服務項目" name="本次體驗的服務項目" required>
+                    <option value=""disabled selected>-- 請選擇 --</option>
+                    <option value="電池更換">電池更換</option>
+                    <option value="螢幕總成更換">螢幕總成更換</option>
+                    <option value="尾插 / 按鍵排線維修">尾插 / 按鍵排線維修</option>
+                    <option value="系統刷機 / 軟體除錯">系統刷機 / 軟體除錯</option>
+                    <option value="僅線上諮詢估價">僅線上諮詢估價</option>
+                </select>
+
+                <p>整體服務滿意度</p>
+                <input type="radio" id="非常滿意" name="整體服務滿意度">
+                <label for="非常滿意">非常滿意（報價透明、維修細心）</label>
+                
+                <input type="radio" id="滿意" name="整體服務滿意度">
+                <label for="滿意">滿意（流程順暢、符合預期）</label>
+                
+                <input type="radio" id="普通" name="整體服務滿意度">
+                <label for="普通">普通（還有進步空間）</label>
+                
+                <input type="radio" id="不滿意" name="整體服務滿意度">
+                <label for="不滿意">不滿意（需要改進）</label>
+                
+                <hr class="分隔線">
+
+                <label for="給極客機研所的建議或鼓勵">給極客機研所的建議或鼓勵</label><br>
+                <textarea id="給極客機研所的建議或鼓勵" name="給極客機研所的建議或鼓勵" rows="5" cols="60" 
+                placeholder="請寫下您對維修品質、溝通速度或網頁體驗的想法..."></textarea><br>
+
+                <button type="submit">送出</button>
+            
+            </form>
+
+        </section>
+        
+        <hr>
+
+        <section id="回饋結語區塊">
+                       
+            <p>感謝您的支持！若手機在保固期間內有任何使用疑問，歡迎隨時透過官方 LINE 與我們聯繫!</p>
+
+            <a href="https://lin.ee/sEidYgk" target="_blank">
+                <button type="button" id="line-button">直接透過官方 LINE 聯繫</button>
+            </a>
+
+            <p>再次感謝您的支持！若手機在保固期間內有任何使用疑問，歡迎隨時透過官方 LINE 與我們聯繫!</p>
+        
+        </section>
+
+    </main>
+
+    <footer id="頁尾區塊">
+        <p id="版權聲明">© 2026 極客機研所<span>GeekLab Mobile. All Rights Reserved.</span></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

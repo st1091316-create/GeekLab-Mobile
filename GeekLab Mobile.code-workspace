@@ -1,0 +1,10 @@
+{
+	"folders": [
+		{
+			"path": "D:/VSCode/GeekLab Mobile"
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "phone html"
+	}
+}

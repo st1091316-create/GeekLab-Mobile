@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/style.css">
+    <link rel="stylesheet" href="../fontawesome-free-7.3.1-web/css/all.min.css">
+    <link rel="icon" type="image/png" href="../images/title-logo.png">
+    <title>極客機研所-維修諮詢</title>
+</head>
+
+<body>
+
+    <header id="頁首區塊">
+
+        <div id="頂部導覽橫幅">
+            <a href="#top"><img id="Logo" src="../images/logo-blue.png" alt="極客機研所Logo"></a>
+            <nav id="主導覽列">
+                <a class="導覽列按鈕" href="../index.html"><i class="fas fa-home"></i> 網站首頁</a>
+                <a class="導覽列按鈕" href="about.html"><i class="fas fa-info-circle"></i> 關於我們</a>
+                <a id="目前頁面" class="導覽列按鈕"><i class="fas fa-wrench"></i> 我要送修</a>
+                <a class="導覽列按鈕" href="contact.html"><i class="fas fa-comment"></i> 意見回饋</a>
+            </nav>
+        </div>
+
+    </header>
+
+    <main id="主要內容區">
+
+        <div id="分頁標題區塊">
+            <h1 id="網站主標題">線上送修<span>登記表單</span></h1>
+            <p>已確認報價並決定送修？填寫以下登記資料，我們收到後將盡快與您聯繫確認!</p>
+        </div>
+
+        <hr class="分隔線">
+
+        <section id="填單前小提醒">
+            <h2>填單前小提醒</h2>
+            <ul>
+                <li>維修前請務必自行備份手機內的重要照片、對話紀錄與資料，避免測試或刷機過程中遺失。</li>
+                <li>若您尚未詢問報價、僅想初步了解維修費用，建議直接點擊「加入官方 LINE」線上詢問會更快。</li>
+            </ul>
+        </section>
+
+        <hr class="分隔線">
+
+        <section id="送修表單區塊">
+
+            <h2>送修登記資料填寫</h2>
+            <form action="" method="post">
+
+                <label for="user-name">聯絡姓名</label><br>
+                <input type="text" id="user-name" name="user-name" placeholder="請輸入您的稱呼" required>
+                <br>
+                <label for="user-phone">聯絡電話</label><br>
+                <input type="tel" id="user-phone" name="user-phone" placeholder="請輸入您的電話" required>
+                <br>
+                <label for="user-line">LINE 暱稱</label><br>
+                <input type="text" id="user-line" name="user-line" placeholder="請輸入您的LINE暱稱" required>
+                <br>
+
+                <label for="手機品牌">手機品牌</label><br>
+                <select id="手機品牌" name="手機品牌" required>
+                    <option value="" disabled selected>請選擇手機品牌</option>
+                    <option value="Samsung">Samsung（三星）</option>
+                    <option value="OPPO">OPPO</option>
+                    <option value="Xiaomi">Xiaomi / Redmi（小米 / 紅米）</option>
+                    <option value="ASUS">ASUS（華碩 / ROG）</option>
+                    <option value="Google Pixel">Google Pixel</option>
+                    <option value="Apple">Apple（僅限系統重灌 / 軟體除錯）</option>
+                    <option value="其他安卓品牌">其他安卓品牌</option>
+                </select>
+                <br>
+                <label for="具體手機型號">具體手機型號</label><br>
+                <input type="text" id="具體手機型號" name="具體手機型號" placeholder="例如 OPPO A73 5G、三星 A14">
+                <br>
+
+                <hr class="分隔線">
+
+                <p>本次維修項目（可複選，實際金額以確認型號後報價為準）</p>
+                <input type="checkbox" id="電池更換" name="本次維修項目" value="電池更換 ($700)">
+                <label for="電池更換">電池更換（一般機型）— 預估 $700</label><br>
+
+                <input type="checkbox" id="螢幕總成更換" name="本次維修項目" value="螢幕總成更換 ($1,500)">
+                <label for="螢幕總成更換">螢幕總成更換（無框總成貼合）— 預估 $1,500</label><br>
+
+                <input type="checkbox" id="高階電競螢幕" name="本次維修項目" value="高階/電競螢幕更換 ($2,700)">
+                <label for="高階電競螢幕">高階 / 電競螢幕更換 — 預估 $2,700</label><br>
+
+                <input type="checkbox" id="尾插排線" name="本次維修項目" value="尾插充電孔/按鍵排線 ($600起)">
+                <label for="尾插排線">尾插充電孔 / 按鍵排線 — 預估 $600↑</label><br>
+
+                <input type="checkbox" id="系統刷機" name="本次維修項目" value="系統刷機/卡開機救磚 ($800)">
+                <label for="系統刷機">系統刷機 / 卡開機救磚 — 預估 $800</label><br>
+
+                <input type="checkbox" id="其他問題" name="本次維修項目" value="其他問題 (另行報價)">
+                <label for="其他問題">其他硬體或軟體問題（另行報價）</label><br>
+                
+                <hr class="分隔線">
+
+                <p>送修與取件方式</p>
+                <input type="radio" id="超商交貨便寄修" name="送修與取件方式" value="超商交貨便寄修">
+                <label for="超商交貨便寄修">超商交貨便寄修（請於下方備註寄回門市）</label><br>
+                <input type="radio" id="桃園藝文中心附近面交" name="送修與取件方式" value="桃園藝文中心附近面交">
+                <label for="桃園藝文中心附近面交">桃園藝文中心附近面交</label><br>
+                
+                <hr class="分隔線">
+
+                <label for="故障細節與備註">故障細節與備註</label><br>
+                <textarea id="故障細節與備註" name="故障細節與備註" rows="5" cols="60" 
+                placeholder="請補充摔機/進水經過、開機密碼是否已解除，或超商寄回門市名稱"></textarea><br>
+
+                <input type="checkbox" id="同意條款" name="同意條款" required>
+                <label for="同意條款">我已詳閱並同意<a href="#送修服務條款與風險確認同意書" id="開啟送修服務條款與風險確認同意書">《送修服務條款與風險確認同意書》</a></label><br>
+
+                <button type="submit">送出送修登記單</button>
+            
+            </form>
+
+            <hr class="分隔線">
+
+        </section>
+
+        <!-- ⬇-⬇-⬇-⟪送修服務條款與風險確認同意書⟫-⬇-⬇-⬇ -->
+
+        <section id="送修服務條款與風險確認同意書區塊">
+
+            <div id="同意書蒙版背景">
+                <div id="送修服務條款與風險確認同意書">
+                    <h3 id="同意書標題">送修服務條款與風險確認同意書</h3>
+                    <label class="同意書項目">
+                        <input class="確認方塊" type="checkbox" name="服務範圍確認" required>
+                        <span><strong>【服務範圍確認】</strong><br>
+                            本工作室專精於 <strong>Android 系列手機硬體維修</strong>；<strong>Apple（iPhone /
+                                iPad）裝置目前僅提供「系統重灌／軟體異常排除」</strong>，暫不受理硬體拆機與零件更換。</span>
+                    </label><br>
+                    <hr>
+                    <label class="同意書項目">
+                        <input class="確認方塊" type="checkbox" name="資料備份免責" required>
+                        <span><strong>【資料備份免責】</strong><br>
+                            維修與系統重灌過程存在資料遺失風險（<strong>iOS
+                                系統重灌必定清除全部資料</strong>）。我已自行完成備份，同意本工作室不負任何資料遺失與救援責任。</span>
+                    </label><br>
+                    <hr>
+                    <label class="同意書項目">
+                        <input class="確認方塊" type="checkbox" name="Apple ID 鎖定確認" required>
+                        <span><strong>【Apple ID 鎖定確認】</strong><br>
+                            （僅蘋果重灌適用）我確認記得本機綁定之 <strong>Apple ID
+                                帳號與密碼</strong>，並保證裝置為本人合法持有；若重灌後因忘記帳密導致啟用鎖定無法進入桌面，仍同意支付系統處理工本費。</span>
+                    </label><br>
+                    <hr>
+                    <label class="同意書項目">
+                        <input class="確認方塊" type="checkbox" name="拆機物理風險告知" required>
+                        <span><strong>【拆機物理風險告知】</strong><br>
+                            曾摔機、受潮進水或機身變形之手機，內部排線與主機板可能已受損，拆機過程中極少數情況可能導致原功能異常或無法開機，我了解並願意承擔此風險。</span>
+                    </label><br>
+                    <hr>
+                    <label class="同意書項目">
+                        <input class="確認方塊" type="checkbox" name="調貨與保固條款" required>
+                        <span><strong>【調貨與保固條款】</strong><br>
+                            冷門機型調貨需 2～4 個工作天（訂金下單後恕不退還）；更換零件享有 <strong>1～3
+                                個月非人為損壞保固</strong>，外力重摔、受潮進水或自行拆機則不在保固範圍內。</span>
+                    </label><br>
+                    <hr>
+                    <div id="同意書按鈕區塊">
+                        <button type="button" id="同意書關閉按鈕"><b>關閉條款視窗</b></button>
+                        <button type="button" id="同意書同意按鈕"><b>我已詳閱並同意</b></button>
+                    </div>
+                </div>
+            </div>
+
+        </section>
+
+        <section id="頁尾提醒">
+            
+            <p>電腦版用戶可直接開啟手機 LINE 掃描行動條碼（官方帳號 ID：@645zqhdp），隨時線上詢問報價。</p>
+
+        </section>
+
+    </main>
+
+    <footer id="頁尾區塊">
+        <p id="版權聲明">© 2026 極客機研所<span>GeekLab Mobile. All Rights Reserved.</span></p>
+    </footer>
+
+    <script src="../js/main.js"></script>
+</body>
+
+</html>

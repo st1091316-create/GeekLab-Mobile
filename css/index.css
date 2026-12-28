@@ -1,0 +1,312 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+    scrollbar-width: none;
+    -ms-overfl: none;
+}
+
+#分隔線 {
+    max-width: 600px;
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+#頂部導覽橫幅 {
+    background-color: rgba(0, 0, 0, 0.8);
+    display: flex;
+    position: fixed;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    padding: 10px 20px;
+    top: 0;
+    left: 0;
+    z-index: 1000;
+}
+
+header {
+    background-color: #0f172a;
+    text-align: center;
+}
+
+header a {
+    color: #049dda;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+#Logo {
+    width: 240px;
+    height: auto;
+    display: block;
+    margin-left: 5px;
+}
+
+#主導覽列 {
+    display: flex;
+    gap: 20px;
+}
+
+.導覽列按鈕 {
+    color: #049dda;
+    text-decoration: none;
+    font-weight: bold;
+    border-bottom: 2px solid transparent;
+    padding-bottom: 4px;
+    transition: all 0.3s ease;
+}
+
+.導覽列按鈕:hover {
+    color: #00d4ff;
+    transform: scale(1.05);
+    text-shadow:  0px 0px 15px #00d4ff;
+    border-bottom-color: #00d4ff;
+}
+
+#目前頁面 {
+    color: #00e5ff;
+    cursor: default;
+    border-bottom-color: #00d4ff;
+}
+
+#網站主標題區 {
+    padding: 20px;
+    text-align: center;
+}
+
+#標題切割線 {
+    display: none;
+}
+
+body {
+    padding-top: 80px;
+    background-color: #0f172a;
+    font-family: "Inter", "Noto Sans TC", sans-serif;
+    letter-spacing: 1.5px;
+}
+
+main {
+    color: #e2e8f0;
+    font-size: 18px;
+    line-height: 1.8;
+    padding:35px;
+}
+
+main ul {
+    list-style-type: none;
+    padding-left: 0;
+}
+
+section {
+    padding-left: 20px;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+section li {
+    margin-bottom: 10px;
+}
+
+#網站主標題,
+.段落標題 {
+    color: #00d4ff;
+    margin-top: 15px;
+    margin-bottom: 10px;
+    text-shadow: 0px 0px 5px #00d4ff;
+}
+
+#品牌標語,
+.價格 {
+    color: #00ff88;
+    font-weight: bold;
+}
+
+#網頁介紹 {
+    text-align: center;
+}
+
+#服務特色清單 {
+    max-width: 600px;
+    margin: 0 auto;
+    text-align: left;
+}
+
+.特色項目 span {
+    color: orange;
+    font-weight: bold;
+}
+
+#計價公式文字 {
+    border: #94a3b8 1px solid;
+    box-shadow: 0px 0px 10px #94a3b8;
+    padding: 10px;
+    border-radius: 10px;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+#價目清單 {
+    max-width: 700px;
+    width: 100%;
+    margin: 0 auto;
+    border-collapse:separate;
+    border: 1px solid #94a3b8;
+    box-shadow: 0px 0px 10px #94a3b8;
+    border-radius: 30px;
+    margin-top: 20px;
+    text-align: left;
+}
+
+#價目清單 th {
+    padding: 0 10px;
+    text-align: center;
+}
+#價目清單 td {
+    padding: 0 10px;
+}
+
+#區塊三 {
+    border: 1px solid #e2e8f0;
+    box-shadow: 0px 0px 10px #94a3b8;
+    max-width: 1000px;
+    margin: 0 auto;
+    margin-top: 30px;
+}
+
+#須知清單 span {
+    color: #00d4ff;
+    font-weight: bold;
+}
+
+#須知清單 .須知項目 em {
+    color: yellow;
+    font-weight: bold;
+}
+
+.須知項目 u {
+    text-underline-offset: 6px;
+}
+
+#區塊三 p {
+    margin-bottom: 20px;
+    text-align: center;
+    color:#cc7400
+}
+
+#須知清單 {
+    width: fit-content;
+    max-width: 90%;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.須知項目 {
+    text-align: left;
+    display: block;
+    margin-top: 12px;
+}
+
+#按鈕區塊 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+button {
+    display: inline-block;
+    background-color: transparent;
+    color: white;
+    letter-spacing: 1.5px;
+    border: 2px solid orange;
+    font-size: 16px;
+    padding: 13px 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background-color: orange;
+    color: black;
+    border-color: orange;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px orange;
+}
+
+#line-button {
+    display: inline-block;
+    background-color: transparent;
+    color: white;
+    border: 2px solid #06c755;
+    font-size: 16px;
+    padding: 13px 20px;
+    cursor: pointer;
+    border-radius: 30px;
+    transition: all 0.3s ease;
+}
+
+#line-button:hover {
+    background-color: #06c755;
+    color: black;
+    border-color: #06c755;
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #06c755;
+}
+
+#社群按鈕區 {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 20px;
+}
+
+.社群按鈕:hover {
+    transform: scale(1.15);
+}
+
+footer {
+    background-color: #161e29;
+    text-align: center;
+    font-size: 14px;
+    color: #94a3b8;
+    padding: 15px;
+}
+
+/* RWD網頁設計 */
+@media screen and (max-width: 768px) {
+    #頂部導覽橫幅 {
+        flex-direction: column;
+        height: auto;
+    }
+
+    #Logo {
+        width: 180px;
+        margin: 10px auto;
+    }
+
+    #主導覽列 {
+        white-space: nowrap;
+        font-size: 14px;
+        gap: 5px;
+    }
+
+    #分隔符號 {
+        display: none;
+    }
+
+    #標題切割線 {
+        display: block;
+        border: 2px solid #00d4ff;
+        border-radius: 50px;
+        box-shadow: 0px 0px 10px #00d4ff;
+    }
+
+    #頁尾區塊 span {
+        display: block;
+    }
+}
