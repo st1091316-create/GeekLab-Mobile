@@ -1,10 +1,28 @@
 {
 	"folders": [
 		{
-			"path": "D:/VSCode/GeekLab Mobile"
+			"path": "."
+		},
+		{
+			"path": "../大綱"
+		},
+		{
+			"path": "../時間表"
 		}
 	],
 	"settings": {
-		"liveServer.settings.multiRootWorkspaceName": "phone html"
+		// 1. 離開視窗時自動存檔（切換去瀏覽器看畫面時不用一直按 Ctrl+S）
+		"files.autoSave": "onFocusChange",
+		// 2. 幫老筆電省效能：搜尋或監控檔案時跳過幾千個 Font Awesome 圖示檔，減少 CPU 負擔
+		"files.watcherExclude": {
+			"**/fontawesome-free-7.3.1-web/**": true
+		},
+		"search.exclude": {
+			"**/fontawesome-free-7.3.1-web/**": true
+		},
+		// 3. 固定 HTML/CSS 縮排為 4 格空白，排版整齊不亂跳
+		"editor.tabSize": 4,
+		// 4. 指定 Live Server 預設用 Google Chrome 開啟預覽
+		"liveServer.settings.CustomBrowser": "chrome"	
 	}
 }
