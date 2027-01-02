@@ -248,6 +248,23 @@ footer {
 
 
 /* RWD網頁設計 */
+@media screen and (max-width: 768px) {
+    #關於我們區塊 {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #關於我們區塊 img {
+        width: 80%;
+        max-width: 400px;
+        margin-bottom: 20px;
+    }
+
+    #關於我們區塊 .文字內容 {
+        text-align: center;
+    }
+    
+}
 .段落標題 {
     text-align: center;
 }
