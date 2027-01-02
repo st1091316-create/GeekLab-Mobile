@@ -49,36 +49,36 @@
 
             <h2>送修登記資料填寫</h2>
             <form action="" method="post">
+                <div id="聯絡資料區塊">
+                    <label for="user-name">聯絡姓名</label><br>
+                    <input type="text" id="user-name" name="user-name" placeholder="請輸入您的稱呼" required>
+                    <br>
+                    <label for="user-phone">聯絡電話</label><br>
+                    <input type="tel" id="user-phone" name="user-phone" placeholder="請輸入您的電話" required>
+                    <br>
+                    <label for="user-line">LINE 暱稱</label><br>
+                    <input type="text" id="user-line" name="user-line" placeholder="請輸入您的LINE暱稱" required>
+                    <br>
 
-                <label for="user-name">聯絡姓名</label><br>
-                <input type="text" id="user-name" name="user-name" placeholder="請輸入您的稱呼" required>
-                <br>
-                <label for="user-phone">聯絡電話</label><br>
-                <input type="tel" id="user-phone" name="user-phone" placeholder="請輸入您的電話" required>
-                <br>
-                <label for="user-line">LINE 暱稱</label><br>
-                <input type="text" id="user-line" name="user-line" placeholder="請輸入您的LINE暱稱" required>
-                <br>
-
-                <label for="手機品牌">手機品牌</label><br>
-                <select id="手機品牌" name="手機品牌" required>
-                    <option value="" disabled selected>請選擇手機品牌</option>
-                    <option value="Samsung">Samsung（三星）</option>
-                    <option value="OPPO">OPPO</option>
-                    <option value="Xiaomi">Xiaomi / Redmi（小米 / 紅米）</option>
-                    <option value="ASUS">ASUS（華碩 / ROG）</option>
-                    <option value="Google Pixel">Google Pixel</option>
-                    <option value="Apple">Apple（僅限系統重灌 / 軟體除錯）</option>
-                    <option value="其他安卓品牌">其他安卓品牌</option>
-                </select>
-                <br>
-                <label for="具體手機型號">具體手機型號</label><br>
-                <input type="text" id="具體手機型號" name="具體手機型號" placeholder="例如 OPPO A73 5G、三星 A14">
-                <br>
-
+                    <label for="手機品牌">手機品牌</label><br>
+                    <select id="手機品牌" name="手機品牌" required>
+                        <option value="" disabled selected>請選擇手機品牌</option>
+                        <option value="Samsung">Samsung（三星）</option>
+                        <option value="OPPO">OPPO</option>
+                        <option value="Xiaomi">Xiaomi / Redmi（小米 / 紅米）</option>
+                        <option value="ASUS">ASUS（華碩 / ROG）</option>
+                        <option value="Google Pixel">Google Pixel</option>
+                        <option value="Apple">Apple（僅限系統重灌 / 軟體除錯）</option>
+                        <option value="其他安卓品牌">其他安卓品牌</option>
+                    </select>
+                    <br>
+                    <label for="具體手機型號">具體手機型號</label><br>
+                    <input type="text" id="具體手機型號" name="具體手機型號" placeholder="例如 OPPO A73 5G、三星 A14">
+                </div>
+                
                 <hr class="分隔線">
-
-                <p>本次維修項目（可複選，實際金額以確認型號後報價為準）</p>
+                
+                <p id="維修項目段落">本次維修項目（可複選，實際金額以確認型號後報價為準）</p>
                 <input type="checkbox" id="電池更換" name="本次維修項目" value="電池更換 ($700)">
                 <label for="電池更換">電池更換（一般機型）— 預估 $700</label><br>
 

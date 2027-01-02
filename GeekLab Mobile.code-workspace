@@ -23,6 +23,7 @@
 		// 3. 固定 HTML/CSS 縮排為 4 格空白，排版整齊不亂跳
 		"editor.tabSize": 4,
 		// 4. 指定 Live Server 預設用 Google Chrome 開啟預覽
-		"liveServer.settings.CustomBrowser": "chrome"	
+		"liveServer.settings.CustomBrowser": "chrome",
+		"liveServer.settings.multiRootWorkspaceName": "GeekLab Mobile"
 	}
 }

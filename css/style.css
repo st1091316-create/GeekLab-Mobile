@@ -9,10 +9,10 @@
     -ms-overfl: none;
 }
 
-#分隔線 {
+.分隔線 {
     max-width: 600px;
-    width: 90%;
-    margin: auto;
+    width: 100%;
+    margin: 10px auto;
     text-align: center;
 }
 
@@ -247,12 +247,24 @@ footer {
 /* ⬇-⬇-⬇-關於我們-⬇-⬇-⬇ */
 
 
-
+/* RWD網頁設計 */
+.段落標題 {
+    text-align: center;
+}
 
 
 /* ⬇-⬇-⬇-維修服務-⬇-⬇-⬇ */
 
+#聯絡資料區塊 {
+    margin-top: 10px;
+    margin-bottom: 20px;
+}
 
+#維修項目段落 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+    font-weight: bold;
+}
 
 
 #開啟送修服務條款與風險確認同意書 {

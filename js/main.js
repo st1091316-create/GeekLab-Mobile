@@ -11,7 +11,6 @@ if (開啟送修服務條款與風險確認同意書) {
         同意書蒙版背景.style.display = "flex";
     });
 }
-
 // 2. 點擊「同意書關閉按鈕」時 -> 隱藏蒙版
 if (同意書關閉按鈕) {
     同意書關閉按鈕.addEventListener("click", function () {
